@@ -1,4 +1,4 @@
-# type funtion
+# type funtion   interables is a funtion that return the type of an object, รายการที่ทำซ้ำได้
 
 print(type(123))        # <class 'int'>
 print(type(45.67))      # <class 'float'>

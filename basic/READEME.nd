@@ -1,0 +1,49 @@
+# Built-in functions (callables):
+# Functions in python
+# print()   ,  print() used to print output to the console
+# input()   ,  input() used to take input from the user
+# len()    ,  len() used to get the length (ความยาว) of an object
+# type()   ,  type() used to get the type of an object
+# str()    ,  str() used to convert an object to a string
+# int()    ,  int() used to convert an object to an integer, when you need whole numbers. (จำนวนเต็ม)
+# float()  ,  float() used to convert an object to a float (จำนวนเต็ม+จุดทศนิยม)
+# bool()   ,  bool() used to convert an object to a boolean
+# range()  ,  range() used to create a range object
+# abs()    ,  abs() used to get the absolute value of a number, används för att få det absoluta värdet av ett tal
+# sum()    ,  sum() used to get the sum of an iterable
+# min()    ,  min() used to get the smallest item in an iterable
+# max()    ,  max() used to get the largest item in an iterable
+# round()  ,  round() used to round a number to a specified number of decimal places, används för att avrunda ett tal till ett visst antal decimaler
+# pow()    ,  pow() used to raise a number to a power
+# dir()    ,  dir() used to get a list of the attributes and methods of an object, ใช้เพื่อรับรายการคุณลักษณะและวิธีการของวัตถุ
+# help()   ,  help() used to get help on a specific object
+# enumerate(),  enumerate() used to add a counter to an iterable
+# sorted() ,  sorted() used to sort an iterable
+# reversed(),  reversed() used to reverse an iterable
+# zip()    ,  zip() used to combine two or more iterables
+# all()    ,  all() used to check if all elements in an iterable are true
+# any()    ,  any() used to check if any element in an iterable is true
+# id()     ,  id() used to get the identity of an object
+# chr()    ,  chr() used to convert an integer to a character
+# ord()    ,  ord() used to convert a character to an integer
+# hex()    ,  hex() used to convert an integer to a hexadecimal string
+# bin()    ,  bin() used to convert an integer to a binary string
+# oct()    ,  oct() used to convert an integer to an octal string
+# divmod() ,  divmod() used to get the quotient and remainder of a division
+# eval()   ,  eval() used to evaluate a string as Python code
+# exec()   ,  exec() used to execute a string of Python code
+# format() ,  format() used to format a string
+# globals() ,  globals() used to get the global symbol table
+# locals()  ,  locals() used to get the local symbol table
+# hash()    ,  hash() used to get the hash value of an object
+# memoryview(),  memoryview() used to create a memory view object
+# callable() ,  callable() used to check if an object is callable
+# isinstance(),  isinstance() used to check if an object is an instance of a class
+
+# Types/constructors (also callable):
+# str, int, float, bool, range, enumerate, zip, memoryview
+
+# The one that’s NOT a separate function:
+# print()() → calls print() (which returns None), then tries to call None → TypeError.
+
+# (Note: you listed abs twice—both refer to the same built-in function.)
